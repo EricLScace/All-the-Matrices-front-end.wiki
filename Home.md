@@ -2,4 +2,4 @@
 
 ## Contents
 
--  [Deployment checklist](./Deployment)
+-   [Deployment checklist](./Deployment)

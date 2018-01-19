@@ -5,7 +5,8 @@ Follow these steps to deploy the client on AWS.
 -   [ ] Open an AWS account. Activate multi-factor authentication.
 -   [ ] [Provision an IAM User.](./provision-iam)
 -   [ ] [Install and configure AWS CLI.](./aws-cli)
--   [ ] [Create an AWS service role for CodeDeploy.](./create-role)
+-   [ ] [Create an AWS service role for CodeDeploy.](./create-service-role)
+-   [ ] [Create an IAM Instance Profile for EC2 instance(s).](./create-iam-instance-profile)
 
 ## Deploy
 -   [ ] Verify the installed AWS CLI is the latest version: see the [GitHub release page](https://github.com/aws/aws-cli/releases) for the current version number.

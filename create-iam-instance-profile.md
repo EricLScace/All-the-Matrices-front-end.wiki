@@ -1,4 +1,4 @@
-# Create IAM Instance Profile for an EC2 Instance
+# Create IAM Instance Profile for a CodeDeploy EC2 Instance
 
 Reference: [Create an IAM Instance Profile for Your Amazon EC2 Instances (Console)](https://docs.aws.amazon.com/codedeploy/latest/userguide/getting-started-create-iam-instance-profile.html#getting-started-create-iam-instance-profile-console) 2018 Jan 19
 

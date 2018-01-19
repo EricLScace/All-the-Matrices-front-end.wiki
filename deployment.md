@@ -5,4 +5,11 @@ Follow these steps to deploy the client on AWS.
 -   [x] Open an AWS account.
 -   [x] [Provision an IAM User.](./provision-iam)
 -   [ ] [Install and configure AWS CLI.](./aws-cli)
--   [ ] Verify the installed AWS CLI is the latest version: see the [GitHub release page](https://github.com/aws/aws-cli/releases).
+-   [ ] Verify the installed AWS CLI is the latest version: see the [GitHub release page](https://github.com/aws/aws-cli/releases) for the current version number. Your installed version can be determined from the shell command
+```shell
+$ aws --version
+```
+Upgrade an installed versions of AWS CLI with the shell command
+```shell
+$ pip install awscli --upgrade --user
+```

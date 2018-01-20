@@ -12,36 +12,19 @@ Reference: [Create an IAM Instance Profile for Your Amazon EC2 Instances (Consol
 -   [ ] Paste the following into the policy document box:
 ```JSON
 {
-  "Version": "2012-10-17",
-  "Statement": [
-    {
-      "Effect": "Allow",
-      "Action": [
-        "s3:Get*",
-        "s3:List*"
-      ],
-      "Resource": [
-        "arn:aws:s3:::aws-codedeploy-us-east-2/*",
-        "arn:aws:s3:::aws-codedeploy-us-east-1/*",
-        "arn:aws:s3:::aws-codedeploy-us-west-1/*",
-        "arn:aws:s3:::aws-codedeploy-us-west-2/*",
-        "arn:aws:s3:::aws-codedeploy-ca-central-1/*",
-        "arn:aws:s3:::aws-codedeploy-eu-west-1/*",
-        "arn:aws:s3:::aws-codedeploy-eu-west-2/*",
-        "arn:aws:s3:::aws-codedeploy-eu-west-3/*",
-        "arn:aws:s3:::aws-codedeploy-eu-central-1/*",
-        "arn:aws:s3:::aws-codedeploy-ap-northeast-1/*",
-        "arn:aws:s3:::aws-codedeploy-ap-northeast-2/*",
-        "arn:aws:s3:::aws-codedeploy-ap-southeast-1/*",
-        "arn:aws:s3:::aws-codedeploy-ap-southeast-2/*",
-        "arn:aws:s3:::aws-codedeploy-ap-south-1/*",
-        "arn:aws:s3:::aws-codedeploy-sa-east-1/*"
-      ]
-    }
-  ]
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Action": [
+                "s3:Get*",
+                "s3:List*"
+            ],
+            "Effect": "Allow",
+            "Resource": "*"
+        }
+    ]
 }
 ```
-> _Note:_ Limit access to the essential S3 code deploy bucket(s) by removing any non-essential lines.
 
 -   [ ] Click the `Review policy` button. The `Review policy` page opens.
 -   [ ] In the `Name` box, enter an appropriate name; e.g., `CodeDeploy-EC2-Permissions`.

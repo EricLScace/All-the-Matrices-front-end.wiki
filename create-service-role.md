@@ -8,7 +8,7 @@ Reference: [AWS: Create a Service Role](https://docs.aws.amazon.com/codedeploy/l
 -   [ ] Click `Create role`. The `Create Role` page opens.
 -   [ ] Click `AWS Service` (probably highlighted by default).
 -   [ ] Under `Choose the service that will use this role`, click `CodeDeploy`.
--   [ ] Under `Selectr your use case`, click `CodeDeploy` (if not already highlighted). Then click the `Next: Permissions` button. The `Attached permissions policy` page will open.
+-   [ ] Under `Select your use case`, click `CodeDeploy` (if not already highlighted). Then click the `Next: Permissions` button. The `Attached permissions policy` page will open.
     > Optional: clicking `AWSCodeDeployRole` will open a new tab with a JSON enumeration of the policies for this default role.
 
 -   [ ] Click the `Next: Review` button. The `Review` page opens.

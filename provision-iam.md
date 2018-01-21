@@ -53,8 +53,8 @@
 -   [ ] On the `Review` screen, check the information. If OK, click `Create user`.
 -   [ ] **This is the only time you will be able to access user keys.** Copy the access key ID and the secret access key (click `Show`) to a safe location; e.g., password manager.  **Do not store them in the repo!**
 -   [ ] Click `Close`.
-- [ ] Return to the IAM overview page, if you are not there already after the previous step.
-- [ ] In the left rail navigation panel, choose `Users`. A list of users, including the one just created, appears.
-- [ ] Click on the just-created user's name. A `Summary` page opens.
-- [ ] Click the `Security credentials` tab.
-- [ ] On the `Console password` row, click the pencil icon. A pop-up appears. Create an initial user password and activate multi-factor authentication.
+-   [ ] Return to the IAM overview page, if you are not there already after the previous step.
+-   [ ] In the left rail navigation panel, choose `Users`. A list of users, including the one just created, appears.
+-   [ ] Click on the just-created user's name. A `Summary` page opens.
+-   [ ] Click the `Security credentials` tab.
+-   [ ] On the `Console password` row, click the pencil icon. A pop-up appears. Create an initial user password and activate multi-factor authentication.

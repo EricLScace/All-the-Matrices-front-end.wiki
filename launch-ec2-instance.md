@@ -94,6 +94,6 @@ https://aws.amazon.com/amazon-linux-2/
 ```
 Note the SSH prompt from the instance in the last line above.
 -   [ ] Run the command `sudo service codedeploy-agent status`.
-- [ ] If the command returns an error, the CodeDeploy agent is not installed. [Reinstall the agent from the command line.](https://docs.aws.amazon.com/codedeploy/latest/userguide/codedeploy-agent-operations-install-linux.html)
-- [ ] If the command returns a message like `error: No AWS CodeDeploy agent running`, the agemt service is not running. Start the agent with `sudo service codedeploy-agent start`. When that command completes, re-check the agent status again with `sudo service codedeploy-agent status`
-- [ ] If the command returns `The AWS CodeDeploy agent is running…`, all is good. Disconnect the SSH session with the command `exit` or Ctl-d. _Note:_ If the connection is flaky or stuck, one can force disconnection by typing three keystrokes: Return, tilde, period.
+-   [ ] If the command returns an error, the CodeDeploy agent is not installed. [Reinstall the agent from the command line.](https://docs.aws.amazon.com/codedeploy/latest/userguide/codedeploy-agent-operations-install-linux.html)
+-   [ ] If the command returns a message like `error: No AWS CodeDeploy agent running`, the agemt service is not running. Start the agent with `sudo service codedeploy-agent start`. When that command completes, re-check the agent status again with `sudo service codedeploy-agent status`
+-   [ ] If the command returns `The AWS CodeDeploy agent is running…`, all is good. Disconnect the SSH session with the command `exit` or Ctl-d. _Note:_ If the connection is flaky or stuck, one can force disconnection by typing three keystrokes: Return, tilde, period.

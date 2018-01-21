@@ -7,7 +7,7 @@ Follow these steps to deploy the client on AWS.
 -   [ ] [Install and configure AWS CLI.](./aws-cli)
 -   [ ] [Create an AWS service role for CodeDeploy.](./create-service-role)
 -   [ ] [Create an IAM Instance Profile for CodeDeploy EC2 instance(s).](./create-iam-instance-profile)
-- [ ] [Launch EC2 Instance(s).](./launch-ec2-instance)
+-   [ ] [Launch EC2 Instance(s).](./launch-ec2-instance)
 
 ## Preparation
 -   [ ] [Prepare the revision for CodeDeploy.](./prepare-revision)

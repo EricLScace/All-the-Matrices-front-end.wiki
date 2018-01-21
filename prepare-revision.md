@@ -6,12 +6,12 @@
 
 
 ## Prepare revision
-- [ ] Run `grunt deploy` on the `development` branch to pack the site  into the `gh-pages` branch. Fix any errors.
-- [ ] When Grunt completes successfully,  checkout the `gh-pages` branch.
+-   [ ] Run `grunt deploy` on the `development` branch to pack the site  into the `gh-pages` branch. Fix any errors.
+-   [ ] When Grunt completes successfully,  checkout the `gh-pages` branch.
 
 **If this is the first deployment, create an AppSpec file for an EC2 deployment:**
-- [ ] Create `appspec.yml` to the `gh-pages` root directory.
-- [ ] Copy in the following template (tailored for this site):
+-   [ ] Create `appspec.yml` to the `gh-pages` root directory.
+-   [ ] Copy in the following template (tailored for this site):
 ```yaml
 version: 1.0
 os: linux
@@ -30,12 +30,13 @@ files:
   - source:
     destination:
 ```
-_Note:_ This striped-down template does not include:
-* permissions assignments to files being copied to the EC2 instance.
-* scripts to run during various lifecycle events of the deployment.
 
-- [ ] Modify the template:
-    - [ ] Update revision number.
+> _Note:_ This striped-down template does not include:
+> *   permissions assignments to files being copied to the EC2 instance.
+> *   scripts to run during various lifecycle events of the deployment.
 
-- [ ] Commit the changes.
-- [ ] Push the commit.
+-   [ ] Modify the template:
+    -   [ ] Update revision number.
+
+-   [ ] Commit the changes.
+-   [ ] Push the commit.

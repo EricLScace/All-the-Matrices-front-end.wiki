@@ -13,6 +13,7 @@ References:
 
 ## Preparation
 -   [ ] [Prepare the revision for CodeDeploy.](./prepare-revision)
+-   [ ] [Create the deployment](./create-deployment)
 
 ## Deploy
 -   [ ] Verify the installed AWS CLI is the latest version: see the [GitHub release page](https://github.com/aws/aws-cli/releases) for the current version number.

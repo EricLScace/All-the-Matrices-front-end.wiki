@@ -1,5 +1,7 @@
 # Deployment checklist
-Follow these steps to deploy the client on AWS.
+
+References:
+*   [Building scalable web apps on AWS](https://www.airpair.com/aws/posts/building-a-scalable-web-app-on-amazon-web-services-p1) tutorial 2018 Jan 21
 
 ## Prerequisites
 -   [ ] Open an AWS account. Activate multi-factor authentication.

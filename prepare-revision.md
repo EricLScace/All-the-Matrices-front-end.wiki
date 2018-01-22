@@ -26,7 +26,7 @@ _First-time creation of an AppSpec file for an EC2 instance deployment:_
 -   [ ] Create `appspec.yml` in the `html` directory.
 -   [ ] Copy in the following template (tailored for this site):
 ```yaml
-version: 1.0.0           # Set the version number.
+version: 0.0
 os: linux
 # During the Install deployment lifecycle event (which occurs between the
 #   BeforeInstall and AfterInstall events), copy the specified files
@@ -53,16 +53,12 @@ files:
   > *   permissions assignments to files being copied to the EC2 instance.
   > *   scripts to run during various lifecycle events of the deployment.
 
-_Update of AppSpec file after the first attempt:_
--   [ ] Update appspec.yml:
-    -   [ ] Update revision number.
-    -   [ ] Verify there are no YAML linter errors.
+-   [ ] Verify there are no YAML linter errors.
 
 ## Create archive & push to GitHub
--   [ ] Move the other files needed by the site (e.g., `index.html`, `favicon.ico`, and `public/`) into the `html` directory.
 -   [ ] Zip up the directory with the shell command:
 ```shell
-$ zip -r -X html.zip html
+$ zip -r -X html.zip appspec.yml public favicon.ico index.html
 ```
 _Note:_ The `-X` switch prevents Mac-specific files such as .DS_store from inclusion in the archive.
 -   [ ] Commit the changes.

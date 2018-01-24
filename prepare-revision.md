@@ -12,15 +12,20 @@ Revision preparation for AWS deployment includes:
 *   [AppSpec file reference manual](https://docs.aws.amazon.com/codedeploy/latest/userguide/reference-appspec-file.html) 2018 Jan 21
 
 ## Prepare code base
--   [ ] Run `grunt deploy` on the `development` branch to pack the site  into the `gh-pages` branch. Fix any errors.
+-   [ ] Run `grunt deploy` on the `master` branch to pack the site into the `gh-pages` branch. Fix any errors.
+-   [ ] Checkout `gh-pages`, commit, push.
 
 ## Create/update the AppSpec file in the `aws-codedeploy` branch
--   [ ] If one does not exist, create a directory `html` to use later for the archive.
--   [ ] Create/edit a `.gitignore` file to include the line
-```text
-html
+-   [ ] Checkout the (or, if first time, create a new) `aws-codedeploy` branch.
+-   [ ] Rebase on the new compiled site:
+```shell
+$ git rebase gh-pages
 ```
-This prevents the `html` directory from being stored in the repo. If the rebase from `gh-pages` imported any other files that should not be included in the zip archive (and, thus, in this branch), include their names in the `.gitignore`.
+_Note:_ Rebasing will not delete any previously-defined `appspec.yml` or `.zip` files.
+-   [ ] Delete any previous `.zip` files:
+```shell
+$ rm -fr *.zip
+```
 
 _First-time creation of an AppSpec file for an EC2 instance deployment:_
 -   [ ] Create `appspec.yml` in the `html` directory.
@@ -49,7 +54,7 @@ files:
 ```
 **Warning!** Spacing between lines and before/after each word is critical. See the AppSpec file reference manual and [YAML specifications](http://www.yaml.org/) for details.
 
-  > _Note:_ This striped-down template does not include:
+  > _Note:_ This striped-down template does not yet include:
   > *   permissions assignments to files being copied to the EC2 instance.
   > *   scripts to run during various lifecycle events of the deployment.
 
@@ -58,7 +63,7 @@ files:
 ## Create archive & push to GitHub
 -   [ ] Zip up the directory with the shell command:
 ```shell
-$ zip -r -X html.zip appspec.yml public favicon.ico index.html
+$ zip -r -X html.zip . -x *.git*
 ```
 _Note:_ The `-X` switch prevents Mac-specific files such as .DS_store from inclusion in the archive.
 -   [ ] Commit the changes.

@@ -11,17 +11,7 @@ References:
 -   [ ] [Create an IAM Instance Profile for CodeDeploy EC2 instance(s).](./create-iam-instance-profile)
 -   [ ] [Launch EC2 Instance(s).](./launch-ec2-instance)
 
-## Preparation
+## Preparation, first deployment, auto-deployment
+-   [ ] [Install Node.js on the EC2 instance](./install-nodejs)
 -   [ ] [Prepare the revision for CodeDeploy.](./prepare-revision)
--   [ ] [Create the deployment](./create-deployment)
-
-## Deploy
--   [ ] Verify the installed AWS CLI is the latest version: see the [GitHub release page](https://github.com/aws/aws-cli/releases) for the current version number.
-    > Your installed version can be determined from the shell command
-    > ```shell
-    > $ aws --version
-    > ```
-    > Upgrade an installed versions of AWS CLI with the shell command
-    > ```shell
-    > $ pip install awscli --upgrade --user
-    > ```
+-   [ ] [Create automatic deployments from GitHub](./create-auto-deployment)
